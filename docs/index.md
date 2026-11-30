@@ -13,7 +13,7 @@ SABERAグラスと通信するアプリを作るための SDK。Android / iOS �
 
 | 項目 | 値 |
 |---|---|
-| ディスプレイ | 640x480、右目単眼 |
+| ディスプレイ（パネル解像度） | 640 × 480 ピクセル、右目単眼 |
 | 通信 | Bluetooth Low Energy 5.3 |
 | マイク | 2個。PCM16 / 16kHz モノラル |
 | タッチセンサー | 1つ。タップ・ダブルタップ・長押し |
@@ -23,7 +23,7 @@ SABERAグラスと通信するアプリを作るための SDK。Android / iOS �
 ## できること
 
 - 用意済みのページ（テレプロンプター・翻訳・AI アシスタント・ナビなど）にテキストを流す
-- 自由配置キャンバスにテキストと画像を座標指定で置く
+- [自由配置キャンバス](pages/canvas.md)（576 × 360 ピクセル）にテキストと画像を座標指定で置く
 - タッチ操作・マイク音声・IMU を受け取ってアプリ側で処理する
 
 ## ドキュメント
@@ -41,3 +41,5 @@ SABERAグラスと通信するアプリを作るための SDK。Android / iOS �
 | --- | --- |
 | [Flutter](https://github.com/jig-SABERA/sabera-sdk/tree/main/samples/flutter) | Android / iOS |
 | [KMP](https://github.com/jig-SABERA/sabera-sdk/tree/main/samples/kmp) | Android / iOS |
+
+Sabera App SDK で作った作品や活用事例を投稿するときは、ハッシュタグ `#sabera` を付けてください。

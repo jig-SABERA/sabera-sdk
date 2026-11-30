@@ -42,4 +42,4 @@ SABERAグラスと通信するアプリを作るための SDK。Android / iOS �
 | [Flutter](https://github.com/jig-SABERA/sabera-sdk/tree/main/samples/flutter) | Android / iOS |
 | [KMP](https://github.com/jig-SABERA/sabera-sdk/tree/main/samples/kmp) | Android / iOS |
 
-Sabera App SDK を使った作品やサンプルを GitHub で公開するときは、リポジトリの `Topics` に [`sabera`](https://github.com/topics/sabera) を追加してください（先頭の `#` は不要です）。
+Sabera App SDK を使った作品やサンプルを GitHub で公開するときは、リポジトリの `Topics` に [`sabera`](https://github.com/topics/sabera) を追加してください。

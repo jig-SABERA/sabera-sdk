@@ -24,7 +24,7 @@ implementation("jp.jig.sabera.app.sdk:sabera-app-core:1.1.5")
 ```
 
 SDK 利用規約の Gradle プラグインを使う場合は、`pluginManagement.repositories` にも同じ Maven リポジトリを追加する。
-iOS は Xcode の Add Package Dependencies に `https://github.com/jig-SABERA/sabera-sdk` を入れ、
+iOS は Xcode の Add Package Dependencies に `https://github.com/jig-SABERA/sabera-sdk-samples` を入れ、
 バージョン `1.1.5` と `SaberaIOS` product を選ぶ。XCFramework の取得にも認証は不要。
 
 ## 全体の流れ

@@ -30,7 +30,7 @@ mermaid:
   version: '11.17.1'
 
 aux_links:
-  GitHub: https://github.com/jig-SABERA/sabera-sdk
+  GitHub: https://github.com/jig-SABERA/sabera-sdk-samples
 
 exclude:
   - Gemfile
